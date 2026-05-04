@@ -1,10 +1,5 @@
 """
 Bonus: inverse problem for the 1D heat equation.
-
-Treat the diffusivity nu as unknown and recover it from N_data = 50 noisy
-observations of the exact solution (sigma = 0.01). Train both an AD-PINN and
-an FDM-PINN, and report the relative error |nu_recovered - nu_true| / nu_true
-for each.
 """
 import time
 
@@ -131,6 +126,9 @@ def train_inverse(model, loss_fn, epochs, lr=1e-3, log_every=2000):
     return loss_history, nu_history, wall
 
 
+
+
+"""DISCLAIMER: OUTPUT CODE GENERATED WITH CLAUDE AI."""
 if __name__ == "__main__":
     EPOCHS = 20_000
 
